@@ -1,4 +1,4 @@
-## ExpNo 5 : Implement Minimax Search Algorithm for a Simple TIC-TAC-TOE game
+## ExpNo 6 : Implement Minimax Search Algorithm for a Simple TIC-TAC-TOE game
 ## Name: ALLAM SESANK
 ## Register Id: 212223240006
 ## Aim:
